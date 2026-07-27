@@ -1,0 +1,77 @@
+export const communityContent = {
+  eyebrow: "Made by our community",
+  heading: "Community Favorites",
+  supporting: "Real moments, bright flavors, shared together.",
+  swipeHint: "Swipe or use the arrows to explore more moments",
+  cta: {
+    label: "Book the Live Bar",
+    href: "./booking.html",
+  },
+};
+
+export const communityMoments = [
+  {
+    image: "./images/community-8979.jpg",
+    alt: "A child choosing toppings at the Frost & Flavors live shaved-ice bar",
+    kicker: "Live Gola Bar",
+    title: "First Taste",
+    description: "Made to order, finished with colorful toppings, and handed over with a smile.",
+    tags: ["Made live", "Fresh", "Colorful"],
+  },
+  {
+    image: "./images/community-8985.jpg",
+    alt: "A guest holding two colorful shaved-ice bowls at an outdoor community event",
+    kicker: "Community Moment",
+    title: "Double the Delight",
+    description: "Two bowls, two flavor combinations, and one very good afternoon together.",
+    tags: ["Sharing", "Festival", "Gola"],
+  },
+  {
+    image: "./images/community-8987.jpg",
+    alt: "Guests reacting joyfully while holding shaved ice at the live bar",
+    kicker: "Festival Favorite",
+    title: "Flavor Reactions",
+    description: "That first bright, tangy spoonful is always the moment we wait for.",
+    tags: ["Joyful", "Tangy", "Fresh"],
+  },
+  {
+    image: "./images/community-8990.jpg",
+    alt: "A guest enjoying two shaved-ice bowls at an outdoor gathering",
+    kicker: "Gathered Together",
+    title: "A Sweet Pause",
+    description: "A refreshing stop in the middle of a warm, lively community celebration.",
+    tags: ["Refreshing", "Together", "Summer"],
+  },
+  {
+    image: "./images/community-8996.jpg",
+    alt: "A family sharing colorful shaved ice on the lawn",
+    kicker: "Made for Sharing",
+    title: "A Family Favorite",
+    description: "Colorful bowls and easy smiles, made even better when they are shared.",
+    tags: ["Family", "Colorful", "Sweet"],
+  },
+  {
+    image: "./images/community-9001.jpg",
+    alt: "A young guest holding a bright shaved-ice bowl at the Frost & Flavors bar",
+    kicker: "Little Moments",
+    title: "Colorful Choices",
+    description: "Every bowl becomes its own creation with a favorite flavor and finishing touch.",
+    tags: ["Custom", "Bright", "Fun"],
+  },
+  {
+    image: "./images/community-9004.jpg",
+    alt: "A close-up of green shaved ice covered with colorful toppings",
+    kicker: "Finished Your Way",
+    title: "The Works",
+    description: "A generous layer of crunch, color, sweetness, and spice over freshly shaved ice.",
+    tags: ["Toppings", "Texture", "Bold"],
+  },
+  {
+    image: "./images/community-9012.jpg",
+    alt: "A smiling child holding a colorful shaved-ice bowl outdoors",
+    kicker: "Summer Favorite",
+    title: "The Best Kind of Smile",
+    description: "Cold, colorful, and just right for a sunny afternoon with the community.",
+    tags: ["Summer", "Smiles", "Fresh"],
+  },
+];

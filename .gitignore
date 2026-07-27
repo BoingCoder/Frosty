@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.tools/
+.qa/
+public/images/*-key.png
+public/images/IMG_*.jpg
+public/images/cotton-candy.png
+public/images/island-strawberry.png
+public/images/kaci-keri.png
+public/images/kala-khatta.png
+public/images/scene-*.png
+!public/images/scene-*-tonal.png
+public/images/shaved-ice-terrain.png
+/eslint.config.js
+/src/components/FlavorCard.js
+/frost_flavors_heritage.png
+/heritage_kachi_keri.png
+/heritage_kala_khatta.png
+/island_cotton_candy.png
+/island_strawberry.png
+/Landing page.png
+/reference-frame.png
+/landing page to emulate.mp4
