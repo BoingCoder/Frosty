@@ -134,16 +134,14 @@ export class FlavorHero {
 
   preload() {
     Promise.all(
-      flavors.flatMap(({ image, scene }) =>
-        [image, scene].map(
-          (source) =>
-            new Promise((resolve) => {
-              const img = new Image();
-              img.onload = resolve;
-              img.onerror = resolve;
-              img.src = source;
-            }),
-        ),
+      flavors.map(
+        ({ scene }) =>
+          new Promise((resolve) => {
+            const img = new Image();
+            img.onload = resolve;
+            img.onerror = resolve;
+            img.src = scene;
+          }),
       ),
     ).then(() => {
       this.carouselRoot.setAttribute("aria-busy", "false");
